@@ -1,0 +1,14 @@
+CUST001,John Smith,New York,212-555-1212,50.00,0.00
+CUST002,Jane Doe,Los Angeles,310-555-1313,125.50,10.00
+CUST003,Robert Johnson,Chicago,312-555-1414,0.00,25.00
+CUST004,Emily Williams,Houston,713-555-1515,75.25,0.00
+CUST005,Michael Brown,Phoenix,602-555-1616,200.00,50.00
+CUST006,Jessica Davis,Philadelphia,215-555-1717,10.75,0.00
+CUST007,David Rodriguez,San Antonio,555-1818,150.00,75.00
+CUST008,Ashley Martinez,San Diego,619-555-1919,30.50,5.00
+CUST009,Christopher Wilson,Dallas,214-555-2020,90.00,0.00
+CUST010,Sarah Garcia,San Jose,408-555-2121,60.25,15.00
+CUST011,Joshua Latagan,Sorsogon City,09097628047,1000.00,500.00
+CUST012,Daniel Park,Singapore,090921321,10000.00,30000.00
+CUST013,Jhero Pura,Japan,231244322,10000.00,20000.00
+CUST014,Paul Indiongco,Placeholder City,000-000-0000,0,0
